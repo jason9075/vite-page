@@ -1,0 +1,116 @@
+.hero {
+  min-height: calc(100dvh - 60px);
+  display: flex;
+  align-items: center;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__visual {
+    display: none;
+  }
+}
+
+.hero__greeting {
+  font-family: var(--font-mono);
+  color: var(--color-accent);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero__name {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.hero__title {
+  font-family: var(--font-mono);
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  color: var(--color-text-muted);
+  min-height: 2em;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.hero__title-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.2em;
+  background: var(--color-accent);
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.hero__bio {
+  color: var(--color-text-muted);
+  max-width: 480px;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ─── Code Block Visual ───────────────────────────────────────────── */
+.hero__code-block {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.hero__code-dots {
+  display: flex;
+  gap: 6px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hero__code-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-border);
+}
+
+.hero__code-dots span:nth-child(1) { background: #ff5f57; }
+.hero__code-dots span:nth-child(2) { background: #ffbd2e; }
+.hero__code-dots span:nth-child(3) { background: #28c940; }
+
+.hero__code {
+  padding: 1.2rem 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.9;
+  color: var(--color-text-muted);
+  min-height: 260px;
+  white-space: pre;
+}
+
+.hero__code .kw  { color: #c792ea; }
+.hero__code .fn  { color: #82aaff; }
+.hero__code .str { color: #c3e88d; }
+.hero__code .cm  { color: #546e7a; }
+.hero__code .num { color: #f78c6c; }
