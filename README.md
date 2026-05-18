@@ -1,5 +1,7 @@
 # vite-page
 
+**Live demo:** https://jason9075.github.io/vite-page &nbsp;·&nbsp; **Repo:** https://github.com/jason9075/vite-page
+
 A demo GitHub Pages site built with Vite. HTML is composed from per-section fragments via a custom Vite plugin, each section owning its own JS and CSS.
 
 ## Structure

@@ -27,6 +27,7 @@ function htmlAssemblePlugin() {
 
 export default defineConfig({
   plugins: [htmlAssemblePlugin()],
+  base: process.env.NODE_ENV === 'production' ? '/vite-page/' : '/',
   server: {
     port: 8080,
   },
